@@ -504,7 +504,7 @@ open class RecognitionActivity : AppCompatActivity(), RecognitionView {
                             id = 0,
                             latitude = "0.0",
                             longitude = "0.0",
-                            dataType = "p",
+                            dataType = "v",
                             busId = sharedPref.getBusId() ?: "",
                             timeStamp = kotlinStatic.gmtTimeRightNow(),
                             childId = studentMatched.childId,
